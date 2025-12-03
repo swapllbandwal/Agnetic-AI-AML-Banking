@@ -1,0 +1,502 @@
+[
+  {
+    "customer_id": "CUST0000",
+    "name": "Customer 0",
+    "dob": "1980-02-16",
+    "residency_status": "UAE Resident",
+    "employment": "Engineer",
+    "monthly_income": 12000,
+    "risk_level": "Low",
+    "account_age_years": 5
+  },
+  {
+    "customer_id": "CUST0001",
+    "name": "Customer 1",
+    "dob": "1986-02-25",
+    "residency_status": "Non-Resident",
+    "employment": "Driver",
+    "monthly_income": 40000,
+    "risk_level": "Low",
+    "account_age_years": 1
+  },
+  {
+    "customer_id": "CUST0002",
+    "name": "Customer 2",
+    "dob": "1982-05-28",
+    "residency_status": "UAE Resident",
+    "employment": "Business Owner",
+    "monthly_income": 18000,
+    "risk_level": "Medium",
+    "account_age_years": 3
+  },
+  {
+    "customer_id": "CUST0003",
+    "name": "Customer 3",
+    "dob": "1985-08-26",
+    "residency_status": "Non-Resident",
+    "employment": "Teacher",
+    "monthly_income": 12000,
+    "risk_level": "Low",
+    "account_age_years": 1
+  },
+  {
+    "customer_id": "CUST0004",
+    "name": "Customer 4",
+    "dob": "1982-05-19",
+    "residency_status": "Non-Resident",
+    "employment": "Business Owner",
+    "monthly_income": 25000,
+    "risk_level": "High",
+    "account_age_years": 8
+  },
+  {
+    "customer_id": "CUST0005",
+    "name": "Customer 5",
+    "dob": "1982-01-25",
+    "residency_status": "Non-Resident",
+    "employment": "Engineer",
+    "monthly_income": 25000,
+    "risk_level": "Low",
+    "account_age_years": 14
+  },
+  {
+    "customer_id": "CUST0006",
+    "name": "Customer 6",
+    "dob": "1988-08-11",
+    "residency_status": "UAE Resident",
+    "employment": "Teacher",
+    "monthly_income": 18000,
+    "risk_level": "Low",
+    "account_age_years": 12
+  },
+  {
+    "customer_id": "CUST0007",
+    "name": "Customer 7",
+    "dob": "1982-06-16",
+    "residency_status": "UAE Resident",
+    "employment": "Business Owner",
+    "monthly_income": 12000,
+    "risk_level": "Medium",
+    "account_age_years": 10
+  },
+  {
+    "customer_id": "CUST0008",
+    "name": "Customer 8",
+    "dob": "1989-05-21",
+    "residency_status": "Non-Resident",
+    "employment": "Driver",
+    "monthly_income": 40000,
+    "risk_level": "Medium",
+    "account_age_years": 13
+  },
+  {
+    "customer_id": "CUST0009",
+    "name": "Customer 9",
+    "dob": "1985-08-22",
+    "residency_status": "Non-Resident",
+    "employment": "Nurse",
+    "monthly_income": 8000,
+    "risk_level": "Low",
+    "account_age_years": 3
+  },
+  {
+    "customer_id": "CUST0010",
+    "name": "Customer 10",
+    "dob": "1982-03-17",
+    "residency_status": "Non-Resident",
+    "employment": "Engineer",
+    "monthly_income": 25000,
+    "risk_level": "High",
+    "account_age_years": 15
+  },
+  {
+    "customer_id": "CUST0011",
+    "name": "Customer 11",
+    "dob": "1983-09-14",
+    "residency_status": "UAE Resident",
+    "employment": "Driver",
+    "monthly_income": 12000,
+    "risk_level": "Medium",
+    "account_age_years": 4
+  },
+  {
+    "customer_id": "CUST0012",
+    "name": "Customer 12",
+    "dob": "1980-08-13",
+    "residency_status": "UAE Resident",
+    "employment": "Business Owner",
+    "monthly_income": 25000,
+    "risk_level": "Low",
+    "account_age_years": 1
+  },
+  {
+    "customer_id": "CUST0013",
+    "name": "Customer 13",
+    "dob": "1984-08-19",
+    "residency_status": "Non-Resident",
+    "employment": "Teacher",
+    "monthly_income": 18000,
+    "risk_level": "Low",
+    "account_age_years": 14
+  },
+  {
+    "customer_id": "CUST0014",
+    "name": "Customer 14",
+    "dob": "1983-07-14",
+    "residency_status": "UAE Resident",
+    "employment": "Driver",
+    "monthly_income": 40000,
+    "risk_level": "High",
+    "account_age_years": 8
+  },
+  {
+    "customer_id": "CUST0015",
+    "name": "Customer 15",
+    "dob": "1989-04-21",
+    "residency_status": "Non-Resident",
+    "employment": "Engineer",
+    "monthly_income": 8000,
+    "risk_level": "High",
+    "account_age_years": 2
+  },
+  {
+    "customer_id": "CUST0016",
+    "name": "Customer 16",
+    "dob": "1981-06-20",
+    "residency_status": "Non-Resident",
+    "employment": "Business Owner",
+    "monthly_income": 18000,
+    "risk_level": "Medium",
+    "account_age_years": 6
+  },
+  {
+    "customer_id": "CUST0017",
+    "name": "Customer 17",
+    "dob": "1984-08-15",
+    "residency_status": "UAE Resident",
+    "employment": "Nurse",
+    "monthly_income": 40000,
+    "risk_level": "Low",
+    "account_age_years": 8
+  },
+  {
+    "customer_id": "CUST0018",
+    "name": "Customer 18",
+    "dob": "1986-08-12",
+    "residency_status": "UAE Resident",
+    "employment": "Business Owner",
+    "monthly_income": 40000,
+    "risk_level": "Low",
+    "account_age_years": 7
+  },
+  {
+    "customer_id": "CUST0019",
+    "name": "Customer 19",
+    "dob": "1986-08-16",
+    "residency_status": "Non-Resident",
+    "employment": "Driver",
+    "monthly_income": 25000,
+    "risk_level": "Medium",
+    "account_age_years": 15
+  },
+  {
+    "customer_id": "CUST0020",
+    "name": "Customer 20",
+    "dob": "1986-08-18",
+    "residency_status": "UAE Resident",
+    "employment": "Engineer",
+    "monthly_income": 18000,
+    "risk_level": "Medium",
+    "account_age_years": 1
+  },
+  {
+    "customer_id": "CUST0021",
+    "name": "Customer 21",
+    "dob": "1989-04-16",
+    "residency_status": "Non-Resident",
+    "employment": "Driver",
+    "monthly_income": 12000,
+    "risk_level": "Medium",
+    "account_age_years": 13
+  },
+  {
+    "customer_id": "CUST0022",
+    "name": "Customer 22",
+    "dob": "1980-06-17",
+    "residency_status": "UAE Resident",
+    "employment": "Business Owner",
+    "monthly_income": 8000,
+    "risk_level": "Medium",
+    "account_age_years": 15
+  },
+  {
+    "customer_id": "CUST0023",
+    "name": "Customer 23",
+    "dob": "1986-02-16",
+    "residency_status": "UAE Resident",
+    "employment": "Teacher",
+    "monthly_income": 25000,
+    "risk_level": "Low",
+    "account_age_years": 6
+  },
+  {
+    "customer_id": "CUST0024",
+    "name": "Customer 24",
+    "dob": "1981-02-17",
+    "residency_status": "UAE Resident",
+    "employment": "Nurse",
+    "monthly_income": 40000,
+    "risk_level": "High",
+    "account_age_years": 5
+  },
+  {
+    "customer_id": "CUST0025",
+    "name": "Customer 25",
+    "dob": "1989-01-27",
+    "residency_status": "UAE Resident",
+    "employment": "Business Owner",
+    "monthly_income": 18000,
+    "risk_level": "High",
+    "account_age_years": 6
+  },
+  {
+    "customer_id": "CUST0026",
+    "name": "Customer 26",
+    "dob": "1985-03-17",
+    "residency_status": "Non-Resident",
+    "employment": "Engineer",
+    "monthly_income": 12000,
+    "risk_level": "Medium",
+    "account_age_years": 10
+  },
+  {
+    "customer_id": "CUST0027",
+    "name": "Customer 27",
+    "dob": "1986-06-17",
+    "residency_status": "UAE Resident",
+    "employment": "Engineer",
+    "monthly_income": 40000,
+    "risk_level": "Low",
+    "account_age_years": 5
+  },
+  {
+    "customer_id": "CUST0028",
+    "name": "Customer 28",
+    "dob": "1980-09-13",
+    "residency_status": "Non-Resident",
+    "employment": "Nurse",
+    "monthly_income": 12000,
+    "risk_level": "Medium",
+    "account_age_years": 10
+  },
+  {
+    "customer_id": "CUST0029",
+    "name": "Customer 29",
+    "dob": "1986-06-24",
+    "residency_status": "Non-Resident",
+    "employment": "Nurse",
+    "monthly_income": 40000,
+    "risk_level": "Low",
+    "account_age_years": 1
+  },
+  {
+    "customer_id": "CUST0030",
+    "name": "Customer 30",
+    "dob": "1980-01-15",
+    "residency_status": "UAE Resident",
+    "employment": "Engineer",
+    "monthly_income": 40000,
+    "risk_level": "High",
+    "account_age_years": 14
+  },
+  {
+    "customer_id": "CUST0031",
+    "name": "Customer 31",
+    "dob": "1989-04-25",
+    "residency_status": "UAE Resident",
+    "employment": "Nurse",
+    "monthly_income": 40000,
+    "risk_level": "Medium",
+    "account_age_years": 6
+  },
+  {
+    "customer_id": "CUST0032",
+    "name": "Customer 32",
+    "dob": "1987-06-20",
+    "residency_status": "Non-Resident",
+    "employment": "Engineer",
+    "monthly_income": 40000,
+    "risk_level": "High",
+    "account_age_years": 5
+  },
+  {
+    "customer_id": "CUST0033",
+    "name": "Customer 33",
+    "dob": "1980-07-20",
+    "residency_status": "UAE Resident",
+    "employment": "Driver",
+    "monthly_income": 25000,
+    "risk_level": "Low",
+    "account_age_years": 5
+  },
+  {
+    "customer_id": "CUST0034",
+    "name": "Customer 34",
+    "dob": "1987-09-11",
+    "residency_status": "Non-Resident",
+    "employment": "Nurse",
+    "monthly_income": 25000,
+    "risk_level": "High",
+    "account_age_years": 8
+  },
+  {
+    "customer_id": "CUST0035",
+    "name": "Customer 35",
+    "dob": "1989-07-13",
+    "residency_status": "UAE Resident",
+    "employment": "Engineer",
+    "monthly_income": 40000,
+    "risk_level": "Low",
+    "account_age_years": 13
+  },
+  {
+    "customer_id": "CUST0036",
+    "name": "Customer 36",
+    "dob": "1988-01-12",
+    "residency_status": "UAE Resident",
+    "employment": "Nurse",
+    "monthly_income": 40000,
+    "risk_level": "Medium",
+    "account_age_years": 7
+  },
+  {
+    "customer_id": "CUST0037",
+    "name": "Customer 37",
+    "dob": "1984-09-21",
+    "residency_status": "UAE Resident",
+    "employment": "Nurse",
+    "monthly_income": 8000,
+    "risk_level": "High",
+    "account_age_years": 13
+  },
+  {
+    "customer_id": "CUST0038",
+    "name": "Customer 38",
+    "dob": "1982-08-23",
+    "residency_status": "UAE Resident",
+    "employment": "Engineer",
+    "monthly_income": 18000,
+    "risk_level": "Low",
+    "account_age_years": 12
+  },
+  {
+    "customer_id": "CUST0039",
+    "name": "Customer 39",
+    "dob": "1984-04-11",
+    "residency_status": "Non-Resident",
+    "employment": "Driver",
+    "monthly_income": 8000,
+    "risk_level": "Low",
+    "account_age_years": 12
+  },
+  {
+    "customer_id": "CUST0040",
+    "name": "Customer 40",
+    "dob": "1989-09-15",
+    "residency_status": "Non-Resident",
+    "employment": "Driver",
+    "monthly_income": 18000,
+    "risk_level": "Medium",
+    "account_age_years": 8
+  },
+  {
+    "customer_id": "CUST0041",
+    "name": "Customer 41",
+    "dob": "1986-01-15",
+    "residency_status": "UAE Resident",
+    "employment": "Teacher",
+    "monthly_income": 8000,
+    "risk_level": "Low",
+    "account_age_years": 8
+  },
+  {
+    "customer_id": "CUST0042",
+    "name": "Customer 42",
+    "dob": "1987-08-12",
+    "residency_status": "Non-Resident",
+    "employment": "Teacher",
+    "monthly_income": 40000,
+    "risk_level": "High",
+    "account_age_years": 1
+  },
+  {
+    "customer_id": "CUST0043",
+    "name": "Customer 43",
+    "dob": "1982-03-25",
+    "residency_status": "Non-Resident",
+    "employment": "Business Owner",
+    "monthly_income": 25000,
+    "risk_level": "Medium",
+    "account_age_years": 1
+  },
+  {
+    "customer_id": "CUST0044",
+    "name": "Customer 44",
+    "dob": "1980-08-21",
+    "residency_status": "UAE Resident",
+    "employment": "Teacher",
+    "monthly_income": 8000,
+    "risk_level": "Low",
+    "account_age_years": 12
+  },
+  {
+    "customer_id": "CUST0045",
+    "name": "Customer 45",
+    "dob": "1980-06-26",
+    "residency_status": "Non-Resident",
+    "employment": "Nurse",
+    "monthly_income": 8000,
+    "risk_level": "Low",
+    "account_age_years": 4
+  },
+  {
+    "customer_id": "CUST0046",
+    "name": "Customer 46",
+    "dob": "1987-08-24",
+    "residency_status": "UAE Resident",
+    "employment": "Engineer",
+    "monthly_income": 8000,
+    "risk_level": "High",
+    "account_age_years": 6
+  },
+  {
+    "customer_id": "CUST0047",
+    "name": "Customer 47",
+    "dob": "1989-03-15",
+    "residency_status": "UAE Resident",
+    "employment": "Teacher",
+    "monthly_income": 8000,
+    "risk_level": "High",
+    "account_age_years": 6
+  },
+  {
+    "customer_id": "CUST0048",
+    "name": "Customer 48",
+    "dob": "1980-07-13",
+    "residency_status": "Non-Resident",
+    "employment": "Driver",
+    "monthly_income": 12000,
+    "risk_level": "Low",
+    "account_age_years": 10
+  },
+  {
+    "customer_id": "CUST0049",
+    "name": "Customer 49",
+    "dob": "1988-06-25",
+    "residency_status": "UAE Resident",
+    "employment": "Driver",
+    "monthly_income": 12000,
+    "risk_level": "Medium",
+    "account_age_years": 7
+  }
+]

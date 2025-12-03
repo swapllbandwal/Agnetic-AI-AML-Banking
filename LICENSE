@@ -1,0 +1,50 @@
+MIT License
+
+Copyright (c) 2025 AML Compliance Team
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+---
+
+DISCLAIMER FOR DEMONSTRATION USE
+
+This software is a PROTOTYPE and DEMONSTRATION of Agentic AI capabilities for 
+Anti-Money Laundering (AML) compliance. It is NOT intended for production use 
+in actual banking or financial compliance operations without proper:
+
+1. Security audits and penetration testing
+2. Regulatory compliance reviews (UAE Central Bank, etc.)
+3. Data protection impact assessments
+4. Legal review and approval
+5. Integration with certified banking systems
+6. Human oversight and approval workflows
+7. Audit trail and logging compliance
+8. Performance and scalability testing under load
+
+The developers, contributors, and distributors of this software make no 
+warranties about its suitability for regulatory compliance or production 
+banking operations. Use at your own risk.
+
+For production deployment in UAE banking or other regulated financial 
+institutions, consult with:
+- Legal counsel
+- Compliance officers
+- Information security teams
+- UAE Central Bank regulatory authorities
+- Licensed system integrators

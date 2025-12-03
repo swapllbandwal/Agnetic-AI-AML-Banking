@@ -1,0 +1,182 @@
+[
+  {
+    "alert_id": "ALRT0000",
+    "customer_id": "CUST0004",
+    "reason": "High-risk geolocation transfer",
+    "threshold": 10000
+  },
+  {
+    "alert_id": "ALRT0001",
+    "customer_id": "CUST0025",
+    "reason": "Multiple structured deposits",
+    "threshold": 10000
+  },
+  {
+    "alert_id": "ALRT0002",
+    "customer_id": "CUST0048",
+    "reason": "Multiple structured deposits",
+    "threshold": 10000
+  },
+  {
+    "alert_id": "ALRT0003",
+    "customer_id": "CUST0021",
+    "reason": "Round-tripping pattern detected",
+    "threshold": 10000
+  },
+  {
+    "alert_id": "ALRT0004",
+    "customer_id": "CUST0008",
+    "reason": "Frequent small cash deposits",
+    "threshold": 10000
+  },
+  {
+    "alert_id": "ALRT0005",
+    "customer_id": "CUST0030",
+    "reason": "Frequent small cash deposits",
+    "threshold": 10000
+  },
+  {
+    "alert_id": "ALRT0006",
+    "customer_id": "CUST0008",
+    "reason": "Round-tripping pattern detected",
+    "threshold": 10000
+  },
+  {
+    "alert_id": "ALRT0007",
+    "customer_id": "CUST0038",
+    "reason": "High-risk geolocation transfer",
+    "threshold": 10000
+  },
+  {
+    "alert_id": "ALRT0008",
+    "customer_id": "CUST0001",
+    "reason": "High-risk geolocation transfer",
+    "threshold": 10000
+  },
+  {
+    "alert_id": "ALRT0009",
+    "customer_id": "CUST0011",
+    "reason": "Frequent small cash deposits",
+    "threshold": 10000
+  },
+  {
+    "alert_id": "ALRT0010",
+    "customer_id": "CUST0030",
+    "reason": "Frequent small cash deposits",
+    "threshold": 10000
+  },
+  {
+    "alert_id": "ALRT0011",
+    "customer_id": "CUST0007",
+    "reason": "Frequent small cash deposits",
+    "threshold": 10000
+  },
+  {
+    "alert_id": "ALRT0012",
+    "customer_id": "CUST0013",
+    "reason": "Round-tripping pattern detected",
+    "threshold": 10000
+  },
+  {
+    "alert_id": "ALRT0013",
+    "customer_id": "CUST0030",
+    "reason": "Frequent small cash deposits",
+    "threshold": 10000
+  },
+  {
+    "alert_id": "ALRT0014",
+    "customer_id": "CUST0010",
+    "reason": "Frequent small cash deposits",
+    "threshold": 10000
+  },
+  {
+    "alert_id": "ALRT0015",
+    "customer_id": "CUST0017",
+    "reason": "Round-tripping pattern detected",
+    "threshold": 10000
+  },
+  {
+    "alert_id": "ALRT0016",
+    "customer_id": "CUST0009",
+    "reason": "Frequent small cash deposits",
+    "threshold": 10000
+  },
+  {
+    "alert_id": "ALRT0017",
+    "customer_id": "CUST0035",
+    "reason": "Frequent small cash deposits",
+    "threshold": 10000
+  },
+  {
+    "alert_id": "ALRT0018",
+    "customer_id": "CUST0029",
+    "reason": "High-risk geolocation transfer",
+    "threshold": 10000
+  },
+  {
+    "alert_id": "ALRT0019",
+    "customer_id": "CUST0028",
+    "reason": "Round-tripping pattern detected",
+    "threshold": 10000
+  },
+  {
+    "alert_id": "ALRT0020",
+    "customer_id": "CUST0004",
+    "reason": "Round-tripping pattern detected",
+    "threshold": 10000
+  },
+  {
+    "alert_id": "ALRT0021",
+    "customer_id": "CUST0045",
+    "reason": "Round-tripping pattern detected",
+    "threshold": 10000
+  },
+  {
+    "alert_id": "ALRT0022",
+    "customer_id": "CUST0020",
+    "reason": "High-risk geolocation transfer",
+    "threshold": 10000
+  },
+  {
+    "alert_id": "ALRT0023",
+    "customer_id": "CUST0047",
+    "reason": "High-risk geolocation transfer",
+    "threshold": 10000
+  },
+  {
+    "alert_id": "ALRT0024",
+    "customer_id": "CUST0049",
+    "reason": "Frequent small cash deposits",
+    "threshold": 10000
+  },
+  {
+    "alert_id": "ALRT0025",
+    "customer_id": "CUST0027",
+    "reason": "Round-tripping pattern detected",
+    "threshold": 10000
+  },
+  {
+    "alert_id": "ALRT0026",
+    "customer_id": "CUST0000",
+    "reason": "Frequent small cash deposits",
+    "threshold": 10000
+  },
+  {
+    "alert_id": "ALRT0027",
+    "customer_id": "CUST0033",
+    "reason": "Frequent small cash deposits",
+    "threshold": 10000
+  },
+  {
+    "alert_id": "ALRT0028",
+    "customer_id": "CUST0031",
+    "reason": "Frequent small cash deposits",
+    "threshold": 10000
+  },
+  {
+    "alert_id": "ALRT0029",
+    "customer_id": "CUST0033",
+    "reason": "High-risk geolocation transfer",
+    "threshold": 10000
+  }
+]
