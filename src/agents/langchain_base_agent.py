@@ -37,8 +37,8 @@ class LangChainBaseAgent(ABC):
         self.temperature = temperature
         self.logger = self._setup_logger()
         
-        # Initialize Azure OpenAI LLM
-        self.llm = self._create_llm()
+        # Initialize LLM using Config (supports GitHub Models, Foundry, Azure OpenAI)
+        self.llm = Config.get_chat_model()
         
         # Execution tracking
         self.execution_count = 0
@@ -61,17 +61,6 @@ class LangChainBaseAgent(ABC):
             logger.addHandler(handler)
         
         return logger
-    
-    def _create_llm(self) -> AzureChatOpenAI:
-        """Create Azure OpenAI LLM instance"""
-        return AzureChatOpenAI(
-            azure_endpoint=Config.AZURE_OPENAI_ENDPOINT,
-            azure_deployment=Config.AZURE_OPENAI_DEPLOYMENT,
-            api_version=Config.AZURE_OPENAI_API_VERSION,
-            api_key=Config.AZURE_OPENAI_API_KEY,
-            temperature=self.temperature,
-            model_name=Config.AZURE_OPENAI_DEPLOYMENT
-        )
     
     @abstractmethod
     def analyze(self, input_data: Dict[str, Any]) -> Dict[str, Any]:
